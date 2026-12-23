@@ -47,7 +47,14 @@
   h2{margin:0;font-weight:700;letter-spacing:-1px;line-height:1.08;font-size:clamp(36px,4.6vw,56px)}
   .story p{margin:0 0 20px;font-size:18px;line-height:1.7}
   .quote{margin:8px 0 28px;padding:0;font-size:clamp(24px,2.6vw,32px);line-height:1.3;font-weight:600;letter-spacing:-.5px;color:#fff}
-  .crew{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .crewtree{display:flex;flex-direction:column;align-items:center}
+  .crewtree .grid{width:100%;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .crewtree .circle{max-width:900px}
+  .crewtree .circle > div{padding:32px 28px}
+  .crewtree .circle h3{font-size:22px}
+  .branch{display:flex;justify-content:center}
+  .branch .line{display:block;width:1px;height:36px;background:#3a3a3a}
+  .branchtag{margin:0;border:1px solid #3a3a3a;border-radius:999px;padding:10px 22px;font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#a3a3a3;text-align:center}
 
   .menu{padding-top:120px;padding-bottom:120px;display:flex;flex-direction:column;gap:56px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:#222;border:1px solid #222}
@@ -115,7 +122,7 @@
       <h2 style="max-width:760px">Elevated, not expensive.</h2>
       <div class="grid">
         <div><h3>Michigan sourced</h3><p class="muted">We're working with Michigan suppliers for our beef, bread and produce, so it tastes like New York and helps out folks close to home.</p></div>
-        <div><h3>No seed oils</h3><p class="muted">Nothing on our menu is cooked in seed oils. Just better ingredients cooked the right way.</p></div>
+        <div><h3>Clean, fresh ingredients</h3><p class="muted">Real, simple ingredients, prepped fresh and cooked to order. Better food, cooked the right way.</p></div>
         <div><h3>Fair prices</h3><p class="muted">Better food shouldn't cost an arm and a leg. A great sandwich should be an everyday thing.</p></div>
       </div>
     </div>
@@ -124,11 +131,18 @@
   <section class="rule">
     <div class="wrap menu">
       <p class="eyebrow">The Crew</p>
-      <div class="grid crew">
-        <div><h3>Tony</h3><p class="muted">Foodie and world traveler. The last-minute addition to the trip that started it all.</p></div>
-        <div><h3>Mark</h3><p class="muted">A restaurant lifer who went from server to GM to operator, and is now an owner and investor. Also a corporate executive and a lifelong foodie.</p></div>
-        <div><h3>Dylan</h3><p class="muted">Commercial real estate broker, foodie and die-hard hustler.</p></div>
-        <div><h3>Marcus <span class="muted" style="font-weight:500">aka Muck</span></h3><p class="muted">Cali born and raised. He loves good food and the trips it takes to find it.</p></div>
+      <div class="crewtree">
+        <div class="grid founders">
+          <div><h3>Tony</h3><p class="muted">Foodie and world traveler. The last-minute addition to the trip that started it all.</p></div>
+          <div><h3>Mark</h3><p class="muted">A restaurant lifer who went from server to GM to operator, and is now an owner and investor. Also a corporate executive and a lifelong foodie.</p></div>
+        </div>
+        <div class="branch" aria-hidden="true"><span class="line"></span></div>
+        <p class="branchtag">Inspiration &amp; collaboration</p>
+        <div class="branch" aria-hidden="true"><span class="line"></span></div>
+        <div class="grid circle">
+          <div><h3>Dylan</h3><p class="muted">Commercial real estate broker, foodie and die-hard hustler.</p></div>
+          <div><h3>Marcus <span class="muted" style="font-weight:500">aka Muck</span></h3><p class="muted">Cali born and raised. He loves good food and the trips it takes to find it.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -139,7 +153,7 @@
       <div class="grid">
         <div><h3>Chopped Cheese</h3><p class="muted">Beef seared and chopped on the flat-top, melted cheese folded through, piled on a toasted hero.</p></div>
         <div><h3>Fries</h3><p class="muted">Crisp, golden and made to share. Or not.</p></div>
-        <div><h3>Shakes</h3><p class="muted">Thick, cold, hand-spun. The only way to finish.</p></div>
+        <div><h3>Treats</h3><p class="muted">Something sweet to finish: thick shakes, cookie sundaes and whatever we dream up next.</p></div>
       </div>
     </div>
   </section>
